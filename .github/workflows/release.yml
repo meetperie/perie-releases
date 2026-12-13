@@ -1,0 +1,42 @@
+# Creates a draft release for a new version of Perie, so the release page names github-actions as its
+# publisher. Perie's `make release … PUBLISH=1` starts this, uploads the DMG and appcast.xml into the
+# draft, then publishes it as the latest release, which is when installed copies see the update.
+name: Create a release
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "The version's tag, e.g. v0.1.0"
+        required: true
+      title:
+        description: "The release's title, e.g. Perie 0.1.0"
+        required: true
+      notes:
+        description: "What's new (Markdown)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  draft:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Create the draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+          TITLE: ${{ inputs.title }}
+          NOTES: ${{ inputs.notes }}
+        run: |
+          if [[ ! "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "::error::The tag must look like v0.1.0"; exit 1
+          fi
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "::error::$TAG already exists"; exit 1
+          fi
+          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --draft \
+            --title "$TITLE" --notes "${NOTES:-$TITLE}" --target main

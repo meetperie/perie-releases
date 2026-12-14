@@ -75,7 +75,7 @@ New versions arrive on their own. When an update is ready, Perie asks once, and 
 
 ## Minimum requirements
 
-| | |
+| | You need |
 |:---|:---|
 | **Mac** | Apple silicon: M1 or newer (Apple menu › About This Mac › *Chip*) |
 | **macOS** | 14 Sonoma or later |

@@ -30,63 +30,28 @@ You know the feeling. The button you need is hiding somewhere in a menu. The ema
 
 **Perie is the friend on the next chair who happens to know every app.** It lives quietly on the edge of your screen, sees what you see, and wakes up the moment you hold a key. No copying, no pasting, no describing what’s in front of you. You just talk.
 
-<p align="center">
-  <img src="assets/scene-ask.svg" width="100%" alt="In a spreadsheet, someone holds Option and asks: where do I export this? Perie circles the export button in violet ink and says: top right, the little box with the arrow.">
-</p>
-
 ## Your superpowers
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🗣️ Ask anything you can see</h3>
-      Hold <kbd>⌥</kbd> and ask about whatever’s on your screen. Perie answers out loud, in a warm, natural voice, and keeps the conversation going.
-    </td>
-    <td width="50%" valign="top">
-      <h3>✏️ It shows you where</h3>
-      “Where’s the export button?” Perie circles it on your screen in violet ink, like a teacher with chalk. No more hunting through menus.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⌨️ Talk, and it types</h3>
-      Hold <kbd>⌘</kbd> and speak. Clean, punctuated text lands wherever your cursor is: Mail, WhatsApp, Slack, Notes, your code editor. The <i>ums</i> quietly disappear.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🙌 Hands-free, when life is busy</h3>
-      Double-tap <kbd>⌥</kbd> and just keep talking. Cooking, homework, a long call: there’s no key to hold. Double-tap again when you’re done.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌏 Speaks your language</h3>
-      18 languages, and it doesn’t mind when you switch halfway through a sentence. Hinglish? <i>Likh diya.</i>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔒 Yours, and only yours</h3>
-      What Perie sees and remembers stays on your Mac. Nothing on a web page can give it orders, and it always asks before it acts.
-    </td>
-  </tr>
-</table>
+Say it the way you’d say it to a friend. Perie handles the rest.
 
-## Made for everyone at your desk
+| You say | Perie |
+|:---|:---|
+| 🗣️ *“What does this error mean?”* | explains it out loud, right where you are |
+| ✏️ *“Where’s the export button?”* | circles it on your screen in violet ink |
+| ⌨️ *“um so tell them I’m running late”* | types **Tell them I’m running late.** |
+| 🌏 *“Mummy, das minute mein pahunch raha hoon”* | types it exactly like that, Hinglish and all |
+| 🙌 *“Next step?”* &nbsp;<sub>(hands covered in dough)</sub> | reads you the next line of the recipe |
+| 🔒 *“Are you keeping my stuff?”* | no. your memories live on your Mac, and nothing you ask is kept in the cloud |
 
-<table>
-  <tr>
-    <td width="33%" valign="top" align="center">
-      <h3>👵</h3>
-      <b>For Dadi</b>, paying the electricity bill online for the first time.<br><sub>“Which button, beta?” Perie circles it.</sub>
-    </td>
-    <td width="33%" valign="top" align="center">
-      <h3>🎒</h3>
-      <b>For the kid</b> stuck on a worksheet at 9 pm.<br><sub>Ask out loud, and Perie explains what’s on the page.</sub>
-    </td>
-    <td width="33%" valign="top" align="center">
-      <h3>💼</h3>
-      <b>For you</b>, three tabs deep in a spreadsheet at 11 pm.<br><sub>Say it, and it’s typed. Ask it, and it’s found.</sub>
-    </td>
-  </tr>
-</table>
+<br>
+
+<p align="center">
+  <b>Made for everyone at your desk.</b><br><br>
+  Dadi, paying her first bill online.<br>
+  Your kid, stuck on question 7.<br>
+  You, three tabs deep at 11 pm.<br><br>
+  <i>One Perie. Everyone just talks.</i>
+</p>
 
 ## Three keys. That’s the whole manual.
 
@@ -107,7 +72,19 @@ Perie waits as a little handle on the edge of your screen. Click it any time to 
 
 New versions arrive on their own. When an update is ready, Perie asks once, and relaunches fresh.
 
-**You’ll need** a Mac with Apple silicon (M1 or newer; check Apple menu › About This Mac › Chip) and macOS 14 or later.
+
+## Minimum requirements
+
+| | |
+|:---|:---|
+| **Mac** | Apple silicon: M1 or newer (Apple menu › About This Mac › *Chip*) |
+| **macOS** | 14 Sonoma or later |
+| **Disk space** | About 200 MB |
+| **Microphone** | Any; the built-in one is perfect |
+| **Internet** | Needed while Perie thinks and talks |
+| **Account** | A Google account, to sign in |
+
+Intel Macs and Windows aren’t supported yet.
 
 ## Early access
 

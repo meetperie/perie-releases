@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340" role="img" aria-label="Power 03: Lightning Typing. Speak, and clean text lands wherever your cursor is.">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1D1A55"/><stop offset="1" stop-color="#2E2A8C"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7EE8FA"/><stop offset="1" stop-color="#7C74FF"/></linearGradient>
+  <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.6" fill="#FFFFFF" opacity=".07"/></pattern>
+</defs>
+<rect x="3" y="3" width="594" height="334" rx="26" fill="url(#bg)" stroke="url(#edge)" stroke-width="4"/>
+<rect x="3" y="3" width="594" height="334" rx="26" fill="url(#dots)"/>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <text x="36" y="58" font-size="14" font-weight="800" letter-spacing="3" fill="#7EE8FA">POWER 03</text>
+  <text x="36" y="104" font-size="34" font-weight="800" fill="#FFFFFF">Lightning Typing</text>
+  <g transform="translate(36 128)">
+    <rect width="86" height="34" rx="9" fill="#FFFFFF"/>
+    <rect y="28" width="86" height="6" rx="3" fill="#B9B4F5"/>
+    <text x="43.0" y="23" text-anchor="middle" font-size="16" font-weight="700" fill="#14123A">Hold ⌘</text>
+  </g>
+  <text x="36" y="226" font-size="19" fill="#C9C5FF">Speak, and clean text lands</text>
+  <text x="36" y="254" font-size="19" fill="#C9C5FF">wherever your cursor is.</text>
+</g>
+<g transform="translate(470 120)"><g><rect x="-50" y="-40" width="120" height="10" rx="5" fill="#FFFFFF" opacity=".9"/><rect x="-50" y="-14" width="96" height="10" rx="5" fill="#FFFFFF" opacity=".9"/><rect x="-50" y="12" width="60" height="10" rx="5" fill="#FFFFFF" opacity=".9"/><rect x="14" y="10" width="5" height="22" fill="#7EE8FA"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect><text x="-50" y="78" font-family="-apple-system, Helvetica, Arial" font-size="17" font-weight="600" fill="#7EE8FA" opacity=".8" text-decoration="line-through">umm, so</text></g></g>
+</svg>

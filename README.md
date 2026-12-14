@@ -1,113 +1,76 @@
-<p align="center">
-  <a href="https://github.com/meetperie/perie-releases/releases/latest">
-    <img src="assets/hero.svg" width="100%" alt="Perie, a little periwinkle cloud in a red cape: a sidekick that gives you superpowers. Talk to your Mac. Perie listens, sees your screen, points the way, and types for you.">
-  </a>
-</p>
+<a href="https://github.com/meetperie/perie-releases/releases/latest"><img src="assets/hero.svg" width="100%" alt="Perie for Mac. A sidekick that gives you superpowers. Hold one key and talk: Perie sees your screen, points the way, and types for you."></a>
 
 <p align="center">
-  <a href="https://github.com/meetperie/perie-releases/releases/latest"><img alt="Get Perie for Mac" src="https://img.shields.io/badge/Get_Perie_for_Mac-FFD166?style=for-the-badge&logo=apple&logoColor=14123A&labelColor=FFD166"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/meetperie/perie-releases/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/meetperie/perie-releases?label=version&color=6C63FF"></a>
-  <img alt="macOS 14 or later" src="https://img.shields.io/badge/macOS-14%2B-14123A">
-  <img alt="Apple Silicon" src="https://img.shields.io/badge/Apple_Silicon-M1%2B-14123A">
-  <img alt="Early access" src="https://img.shields.io/badge/early_access-invite_only-FF6B6B">
+  <a href="https://github.com/meetperie/perie-releases/releases/latest"><b>Download Perie for Mac</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://meetperie.com">meetperie.com</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:hi@meetperie.com">hi@meetperie.com</a>
 </p>
 
 <br>
 
-## 🦸 Every hero needs a sidekick
+Perie isn’t a chatbot in a tab.
 
-Every superhero has someone in their ear. You have a to-do list, forty browser tabs and an email you’ve been “about to write” since Tuesday.
-
-**Meet Perie.** A small, cheerful cloud that lives on the edge of your screen, and never gets tired of helping. Hold one key and just talk. Perie listens, looks at what you’re looking at, and answers right on top of the app you’re in. No prompts to write. No menus to hunt through. Your mouse can finally retire.
+It’s a small cloud that lives on the edge of your screen, sees what you see, and wakes up the moment you hold a key. No copying. No pasting. No explaining what’s in front of you. **You just talk.**
 
 <br>
 
-## ⚡ Your new superpowers
+### Ask about anything you can see.
 
-<table>
-  <tr>
-    <td width="50%"><img src="assets/power-hearing.svg" width="100%" alt="Power 01, Super Hearing: hold Option and ask anything about your screen. Perie talks back, like a friend."></td>
-    <td width="50%"><img src="assets/power-chalk.svg" width="100%" alt="Power 02, Chalk Vision: ask where something is, and Perie circles the exact button you need, in purple ink."></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="assets/power-typing.svg" width="100%" alt="Power 03, Lightning Typing: hold Command and speak, and clean text lands wherever your cursor is."></td>
-    <td width="50%"><img src="assets/power-handsfree.svg" width="100%" alt="Power 04, Hands-Free Mode: double-tap Option and just talk. No key to hold."></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="assets/power-languages.svg" width="100%" alt="Power 05, Speaks Your Language: 18 languages, and you can mix two in one sentence."></td>
-    <td width="50%"><img src="assets/power-privacy.svg" width="100%" alt="Power 06, Force Field: your screen and memories stay on your Mac, never on ours."></td>
-  </tr>
-</table>
+Hold <kbd>⌥</kbd> and ask. Perie answers out loud, and draws on your screen in violet ink, right where you need to look.
+
+<img src="assets/scene-ask.svg" width="100%" alt="In a spreadsheet, someone holds Option and asks: where do I export this? Perie circles the export button in violet ink and says: top right, the little box with the arrow.">
 
 <br>
 
-## 🎮 The control panel
+### Talk, and it types.
 
-Three moves. That’s the whole training montage.
+Hold <kbd>⌘</kbd> in any app. Your words land wherever your cursor is: punctuated, capitalised, and minus every *um*.
 
-| Power move | What happens |
-|:---:|---|
-| Hold <kbd>⌥ Option</kbd> | Perie listens, then answers. Let go when you’re done talking. |
-| Hold <kbd>⌘ Command</kbd> | Your words appear as text wherever your cursor is, minus the ums. |
-| Double-tap <kbd>⌥ Option</kbd> | Hands-free. Talk as long as you like, double-tap again to stop. |
-
-Perie waits as a little handle on the edge of your screen. Click it any time to open Perie’s drawer.
+<img src="assets/scene-type.svg" width="100%" alt="Someone holds Command and says: um so like tell them I'm running ten minutes late, start without me. The email reads: Running ten minutes late, start without me.">
 
 <br>
 
-## 🚀 Suit up in two minutes
+### In your language. Or two at once.
 
-**1. Grab the suit.** Download the newest `Perie-<version>.dmg` from the **[latest release](https://github.com/meetperie/perie-releases/releases/latest)**.
+Eighteen languages, and it doesn’t mind when you switch halfway through a sentence.
 
-**2. Put it on.** Open the download and drag **Perie** into **Applications**.
-
-**3. Get past the bouncer.** Early-access builds aren’t registered with Apple yet, so your Mac asks you to vouch for Perie. You only do this once:
-- when your Mac says it can’t open Perie, click **Done**;
-- open **System Settings › Privacy & Security**, scroll down to **Security**, and click **Open Anyway**;
-- enter your Mac password and click **Open**.
-
-> 💡 You may see the bouncer twice: once for the download, once for Perie itself. Same steps both times.
-
-**4. Say the magic words.** Sign in with Google, then let Perie use the **Microphone** (to hear you), **Screen Recording** (to see what you’re asking about) and **Accessibility** (to point things out; on the newest macOS it’s called *Device Control and Data Access*).
-
-**5. Hold <kbd>⌥</kbd> and say hi.** 👋
-
-New powers arrive on their own: when an update is ready, Perie shows a small window. One click, and your sidekick levels up.
+<img src="assets/scene-languages.svg" width="100%" alt="Someone holds Command and says, in Hinglish: Mummy, das minute mein pahunch raha hoon, khana rakh dena. Perie types it exactly as said.">
 
 <br>
 
-## 🧰 Sidekick specs
+### Hands full? Double-tap.
 
-| Needs | |
-|---|---|
-| **Mac** | Apple silicon, M1 or newer (Apple menu › About This Mac › *Chip*) |
-| **macOS** | 14 Sonoma or later |
-| **Microphone** | The built-in one is perfect |
-| **Languages** | 18, including English, Hindi and Hinglish |
+Double-tap <kbd>⌥</kbd> and keep talking. Nothing to hold while you cook, sketch, or pace around thinking out loud.
+
+<img src="assets/scene-handsfree.svg" width="100%" alt="A recipe is open on screen. Someone double-taps Option and asks: next step? Perie answers: add the ginger, then let it boil twice.">
 
 <br>
 
-## 🛡️ The sidekick code
+### It sees everything. It tells no one.
 
-- **Your stuff stays yours.** What Perie sees and remembers lives on your Mac.
-- **Screens can’t boss Perie around.** Text on a web page or in an email is never an order.
-- **Perie asks first.** Anything it would do for you waits for your OK.
+What Perie sees on your screen, and everything it remembers about you, stays on your Mac. Words on a web page or in an email can never give it orders. And it asks before it does anything on your behalf.
 
 <br>
 
-## 💌 Join the league
+### Two minutes and one cup of chai.
 
-Perie is **invite only** while we train with our first testers, and opens to everyone soon. Things may wobble now and then, and every bit of feedback makes your sidekick stronger.
+1. Download **Perie** from the [latest release](https://github.com/meetperie/perie-releases/releases/latest), open it, and drag Perie into **Applications**.
+2. Perie is in early access and isn’t registered with Apple yet, so your Mac stops it the first time. Click **Done**, then open **System Settings › Privacy & Security** and click **Open Anyway**. It may ask twice: once for the download, once for Perie.
+3. Sign in with Google, and allow the **Microphone**, **Screen Recording** and **Accessibility** (called *Device Control and Data Access* on the newest macOS).
+4. Hold <kbd>⌥</kbd> and say hi.
 
-Found a bug, dreamed up a new power, or just want to say hi? **[hi@meetperie.com](mailto:hi@meetperie.com)**
+Perie updates itself. When there’s something new, it’ll ask once, and that’s it.
+
+<sub>Needs a Mac with Apple silicon (M1 or later) and macOS 14 or newer.</sub>
 
 <br>
 
-<p align="center">
-  <img src="assets/perie-icon.png" width="64" alt="Perie's icon"><br>
-  <a href="https://meetperie.com"><b>meetperie.com</b></a><br>
-  <sub>Made with chalk dust in India. This repository holds Perie’s downloads and update feed only.</sub>
-</p>
+### Early access
+
+Perie is invite only while our first testers put it through its paces. It will wobble now and then. Tell us when it does, or when it makes your day: **[hi@meetperie.com](mailto:hi@meetperie.com)**
+
+<br>
+
+<p align="center"><sub>Made with chalk dust in India.</sub></p>

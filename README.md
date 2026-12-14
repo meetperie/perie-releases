@@ -79,7 +79,7 @@ You know the feeling. The button you need is hiding somewhere in a menu. The ema
     </td>
     <td width="33%" valign="top" align="center">
       <h3>🎒</h3>
-      <b>For the kid</b> stuck on a worksheet at 9 pm.<br><sub>Ask out loud, and get it explained, not just answered.</sub>
+      <b>For the kid</b> stuck on a worksheet at 9 pm.<br><sub>Ask out loud, and Perie explains what’s on the page.</sub>
     </td>
     <td width="33%" valign="top" align="center">
       <h3>💼</h3>

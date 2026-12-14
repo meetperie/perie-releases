@@ -19,7 +19,7 @@
 
 ## 🦸 Every hero needs a sidekick
 
-Batman has his butler. You have a to-do list, forty browser tabs and an email you’ve been “about to write” since Tuesday.
+Every superhero has someone in their ear. You have a to-do list, forty browser tabs and an email you’ve been “about to write” since Tuesday.
 
 **Meet Perie.** A small, cheerful cloud that lives on the edge of your screen, and never gets tired of helping. Hold one key and just talk. Perie listens, looks at what you’re looking at, and answers right on top of the app you’re in. No prompts to write. No menus to hunt through. Your mouse can finally retire.
 
@@ -81,7 +81,7 @@ New powers arrive on their own: when an update is ready, Perie shows a small win
 
 ## 🧰 Sidekick specs
 
-| | |
+| Needs | |
 |---|---|
 | **Mac** | Apple silicon, M1 or newer (Apple menu › About This Mac › *Chip*) |
 | **macOS** | 14 Sonoma or later |

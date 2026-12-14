@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340" role="img" aria-label="Power 05: Speaks Your Language. Mix two in one sentence. Hinglish? Likh diya.">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1D1A55"/><stop offset="1" stop-color="#2E2A8C"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFD166"/><stop offset="1" stop-color="#7C74FF"/></linearGradient>
+  <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.6" fill="#FFFFFF" opacity=".07"/></pattern>
+</defs>
+<rect x="3" y="3" width="594" height="334" rx="26" fill="url(#bg)" stroke="url(#edge)" stroke-width="4"/>
+<rect x="3" y="3" width="594" height="334" rx="26" fill="url(#dots)"/>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <text x="36" y="58" font-size="14" font-weight="800" letter-spacing="3" fill="#FFD166">POWER 05</text>
+  <text x="36" y="104" font-size="34" font-weight="800" fill="#FFFFFF">Speaks Your Language</text>
+  <g transform="translate(36 128)">
+    <rect width="152" height="34" rx="9" fill="#FFFFFF"/>
+    <rect y="28" width="152" height="6" rx="3" fill="#B9B4F5"/>
+    <text x="76.0" y="23" text-anchor="middle" font-size="16" font-weight="700" fill="#14123A">18 languages</text>
+  </g>
+  <text x="36" y="226" font-size="19" fill="#C9C5FF">Mix two in one sentence.</text>
+  <text x="36" y="254" font-size="19" fill="#C9C5FF">Hinglish? Likh diya.</text>
+</g>
+<g transform="translate(470 120)"><g transform="translate(38 0)"><g transform="translate(-10 -40)"><rect x="-41.0" y="-20" width="82" height="38" rx="19" fill="#FFFFFF"/><text y="6" text-anchor="middle" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#14123A">Hello</text></g><g transform="translate(20 10)"><rect x="-47.0" y="-20" width="94" height="38" rx="19" fill="#FFD166"/><text y="6" text-anchor="middle" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#14123A">नमस्ते</text></g><g transform="translate(-20 60)"><rect x="-35.0" y="-20" width="70" height="38" rx="19" fill="#FFFFFF"/><text y="6" text-anchor="middle" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#14123A">Hola</text></g></g></g>
+</svg>
